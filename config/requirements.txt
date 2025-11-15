@@ -1,0 +1,17 @@
+psycopg2-binary
+pandas
+numpy
+scikit-learn
+websockets
+requests
+beautifulsoup4
+pymarkdown
+pyyaml
+psutil
+redis
+pytest-asyncio
+pytest-benchmark
+joblib
+docker
+nltk
+asyncpg

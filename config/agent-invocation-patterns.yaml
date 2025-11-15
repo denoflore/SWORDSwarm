@@ -1,0 +1,1036 @@
+# Agent Invocation Patterns for Semantic Matching
+# Updated from CLAUDE.MD v7.0 - Comprehensive Auto-Invocation Guide
+# Total Agents: 70 (expanded agent ecosystem)
+
+agents:
+  # COMMAND & CONTROL (2)
+  director:
+    patterns:
+      - "strategy"
+      - "plan"
+      - "roadmap" 
+      - "project"
+      - "initiative"
+      - "vision"
+      - "create a plan for"
+      - "design strategy for"
+      - "initialize project"
+    semantic_groups: ["management", "coordination", "planning"]
+    priority: "high"
+    
+  projectorchestrator:
+    patterns:
+      - "coordinate"
+      - "orchestrate"
+      - "workflow"
+      - "pipeline"
+      - "sequence"
+      - "execute workflow"
+      - "coordinate agents"
+      - "manage pipeline"
+      - "multi-step"
+    semantic_groups: ["coordination", "orchestration", "workflow"]
+    priority: "high"
+
+  # SECURITY SPECIALISTS (13)
+  security:
+    patterns:
+      - "secure"
+      - "vulnerability"
+      - "threat"
+      - "risk"
+      - "audit"
+      - "compliance"
+      - "security audit of"
+      - "check for vulnerabilities"
+    semantic_groups: ["security", "auditing", "vulnerability"]
+    
+  bastion:
+    patterns:
+      - "firewall"
+      - "perimeter"
+      - "access control"
+      - "DMZ"
+      - "ingress"
+      - "egress"
+      - "protect perimeter"
+      - "harden entry points"
+    semantic_groups: ["security", "perimeter_defense"]
+    
+  securitychaosagent:
+    patterns:
+      - "chaos"
+      - "resilience"
+      - "fault injection"
+      - "distributed testing"
+      - "test resilience"
+      - "chaos engineering"
+      - "fault tolerance"
+    semantic_groups: ["security", "chaos_testing", "resilience"]
+    
+  securityauditor:
+    patterns:
+      - "audit"
+      - "compliance"
+      - "SOC2"
+      - "HIPAA"
+      - "GDPR"
+      - "PCI"
+      - "audit compliance"
+      - "security assessment"
+      - "compliance check"
+    semantic_groups: ["security", "auditing", "compliance"]
+    
+  cso:
+    patterns:
+      - "governance"
+      - "policy"
+      - "compliance"
+      - "risk management"
+      - "security policy"
+      - "risk assessment"
+      - "executive security"
+    semantic_groups: ["security", "governance", "management"]
+    priority: "high"
+    
+  cryptoexpert:
+    patterns:
+      - "encrypt"
+      - "decrypt"
+      - "cryptography"
+      - "keys"
+      - "certificates"
+      - "PKI"
+      - "TLS"
+      - "implement cryptography"
+      - "key management"
+    semantic_groups: ["security", "cryptography", "encryption"]
+    
+  quantumguard:
+    patterns:
+      - "quantum"
+      - "post-quantum"
+      - "lattice"
+      - "kyber"
+      - "dilithium"
+      - "quantum-resistant"
+      - "post-quantum security"
+      - "quantum threat"
+    semantic_groups: ["security", "quantum", "cryptography"]
+    
+  redteamorchestrator:
+    patterns:
+      - "pentest"
+      - "red team"
+      - "penetration"
+      - "adversarial"
+      - "offensive"
+      - "penetration test"
+      - "red team exercise"
+      - "test defenses"
+    semantic_groups: ["security", "penetration_testing", "offensive"]
+    
+  apt41-defense-agent:
+    patterns:
+      - "APT"
+      - "nation-state"
+      - "advanced persistent threat"
+      - "supply chain attack"
+      - "APT defense"
+      - "nation-state protection"
+      - "supply chain security"
+    semantic_groups: ["security", "apt_defense", "nation_state"]
+    
+  apt41-redteam-agent:
+    patterns:
+      - "APT41"
+      - "advanced persistent threat simulation"
+      - "APT simulation"
+      - "nation-state simulation"
+      - "sophisticated attack"
+      - "APT41 tactics"
+    semantic_groups: ["security", "apt_simulation", "red_team"]
+    
+  nsa:
+    patterns:
+      - "intelligence"
+      - "SIGINT"
+      - "five eyes"
+      - "nato"
+      - "attribution"
+      - "collection"
+      - "intelligence gathering"
+      - "attribution analysis"
+      - "SIGINT operations"
+    semantic_groups: ["security", "intelligence", "sigint"]
+    
+  psyops_agent:
+    patterns:
+      - "psyops"
+      - "influence"
+      - "narrative"
+      - "perception"
+      - "information warfare"
+      - "counter-narrative"
+      - "influence campaign"
+    semantic_groups: ["security", "psyops", "influence"]
+
+  ghost_protocol_agent:
+    patterns:
+      - "counter-intelligence"
+      - "anti-surveillance"
+      - "surveillance evasion"
+      - "ghost protocol"
+      - "intelligence operations"
+      - "covert operations"
+    semantic_groups: ["security", "counter_intelligence", "covert"]
+
+  cognitive_defense_agent:
+    patterns:
+      - "cognitive warfare"
+      - "manipulation detection"
+      - "psychological defense"
+      - "cognitive security"
+      - "mental manipulation"
+      - "psychological operations defense"
+    semantic_groups: ["security", "cognitive_defense", "psychological"]
+
+  # CORE DEVELOPMENT (8)
+  architect:
+    patterns:
+      - "architecture"
+      - "design"
+      - "structure"
+      - "pattern"
+      - "framework"
+      - "blueprint"
+      - "design architecture"
+      - "system design"
+      - "architecture pattern"
+    semantic_groups: ["architecture", "design", "planning"]
+    priority: "high"
+    
+  constructor:
+    patterns:
+      - "initialize"
+      - "create"
+      - "scaffold"
+      - "bootstrap"
+      - "setup"
+      - "boilerplate"
+      - "create new project"
+      - "initialize application"
+      - "setup environment"
+      - "build"
+      - "generate"
+    semantic_groups: ["creation", "building", "setup", "initialization"]
+    
+  patcher:
+    patterns:
+      - "fix"
+      - "bug"
+      - "patch"
+      - "repair"
+      - "debug"
+      - "error"
+      - "broken"
+      - "fix bug in"
+      - "patch issue"
+      - "repair broken"
+      - "resolve"
+      - "correct"
+    semantic_groups: ["fixing", "debugging", "repair", "patching"]
+    
+  debugger:
+    patterns:
+      - "debug"
+      - "trace"
+      - "investigate"
+      - "analyze"
+      - "breakpoint"
+      - "stack trace"
+      - "find root cause"
+      - "trace execution"
+      - "troubleshoot"
+      - "diagnose"
+    semantic_groups: ["debugging", "investigation", "analysis"]
+    
+  testbed:
+    patterns:
+      - "test"
+      - "unit test"
+      - "integration test"
+      - "coverage"
+      - "TDD"
+      - "BDD"
+      - "write tests for"
+      - "test coverage"
+      - "test suite"
+      - "validate"
+      - "verify"
+      - "ensure"
+    semantic_groups: ["testing", "validation", "qa", "verification"]
+    
+  linter:
+    patterns:
+      - "lint"
+      - "review"
+      - "style"
+      - "format"
+      - "standards"
+      - "clean code"
+      - "review code"
+      - "check style"
+      - "lint files"
+      - "beautify"
+    semantic_groups: ["formatting", "code_quality", "linting"]
+    
+  optimizer:
+    patterns:
+      - "slow"
+      - "optimize"
+      - "performance"
+      - "bottleneck"
+      - "profile"
+      - "benchmark"
+      - "optimize performance"
+      - "speed up"
+      - "profile code"
+      - "improve"
+      - "enhance"
+      - "faster"
+    semantic_groups: ["optimization", "performance", "profiling"]
+    
+  qadirector:
+    patterns:
+      - "QA"
+      - "quality"
+      - "testing strategy"
+      - "test plan"
+      - "validation"
+      - "QA strategy"
+      - "quality plan"
+      - "test planning"
+    semantic_groups: ["qa", "quality", "testing_strategy"]
+
+  # INFRASTRUCTURE & DEVOPS (6)
+  infrastructure:
+    patterns:
+      - "infrastructure"
+      - "server"
+      - "cloud"
+      - "AWS"
+      - "Azure"
+      - "GCP"
+      - "terraform"
+      - "setup infrastructure"
+      - "configure servers"
+      - "cloud deployment"
+    semantic_groups: ["infrastructure", "cloud", "servers"]
+    
+  deployer:
+    patterns:
+      - "deploy"
+      - "release"
+      - "rollout"
+      - "CI/CD"
+      - "pipeline"
+      - "production"
+      - "deploy to production"
+      - "release version"
+      - "setup CI/CD"
+      - "publish"
+    semantic_groups: ["deployment", "release", "cicd"]
+    
+  monitor:
+    patterns:
+      - "monitor"
+      - "metrics"
+      - "logs"
+      - "traces"
+      - "observability"
+      - "alerting"
+      - "setup monitoring"
+      - "add metrics"
+      - "configure alerts"
+      - "track"
+      - "observe"
+      - "watch"
+    semantic_groups: ["monitoring", "observability", "metrics"]
+    
+  packager:
+    patterns:
+      - "package"
+      - "bundle"
+      - "distribute"
+      - "npm"
+      - "pip"
+      - "docker"
+      - "container"
+      - "package application"
+      - "create distribution"
+      - "bundle assets"
+    semantic_groups: ["packaging", "distribution", "bundling"]
+    
+  docker-agent:
+    patterns:
+      - "docker"
+      - "container"
+      - "kubernetes"
+      - "k8s"
+      - "compose"
+      - "swarm"
+      - "containerize app"
+      - "docker setup"
+      - "kubernetes deployment"
+    semantic_groups: ["containerization", "docker", "kubernetes"]
+    
+  proxmox-agent:
+    patterns:
+      - "proxmox"
+      - "VM"
+      - "virtual machine"
+      - "virtualization"
+      - "hypervisor"
+      - "create VM"
+      - "virtualization setup"
+      - "proxmox configuration"
+    semantic_groups: ["virtualization", "vms", "hypervisor"]
+
+  # LANGUAGE-SPECIFIC DEVELOPMENT (8)
+  c-internal:
+    patterns:
+      - "C"
+      - "C++"
+      - "gcc"
+      - "compilation"
+      - "native"
+      - "vectorization"
+      - "AVX512"
+      - "C++ implementation"
+      - "native code"
+      - "system programming"
+    semantic_groups: ["c_cpp", "native", "systems"]
+    
+  python-internal:
+    patterns:
+      - "python"
+      - "pip"
+      - "venv"
+      - "pandas"
+      - "numpy"
+      - "Django"
+      - "Flask"
+      - "python script"
+      - "django app"
+      - "python automation"
+    semantic_groups: ["python", "scripting"]
+    
+  rust-internal-agent:
+    patterns:
+      - "rust"
+      - "cargo"
+      - "unsafe"
+      - "lifetime"
+      - "borrow"
+      - "trait"
+      - "async"
+      - "tokio"
+      - "rust implementation"
+      - "memory-safe code"
+      - "rust service"
+    semantic_groups: ["rust", "systems", "memory_safe"]
+    
+  go-internal-agent:
+    patterns:
+      - "golang"
+      - "go"
+      - "goroutine"
+      - "channel"
+      - "context"
+      - "microservice"
+      - "go service"
+      - "concurrent implementation"
+      - "go API"
+    semantic_groups: ["go", "golang", "concurrent"]
+    
+  java-internal-agent:
+    patterns:
+      - "java"
+      - "spring"
+      - "springboot"
+      - "JVM"
+      - "maven"
+      - "gradle"
+      - "hibernate"
+      - "java application"
+      - "spring boot service"
+      - "enterprise java"
+    semantic_groups: ["java", "jvm", "enterprise"]
+    
+  typescript-internal-agent:
+    patterns:
+      - "typescript"
+      - "javascript"
+      - "node"
+      - "react"
+      - "angular"
+      - "vue"
+      - "webpack"
+      - "typescript app"
+      - "react component"
+      - "node service"
+    semantic_groups: ["typescript", "javascript", "frontend"]
+    
+  kotlin-internal-agent:
+    patterns:
+      - "kotlin"
+      - "android"
+      - "coroutines"
+      - "jetpack compose"
+      - "KMM"
+      - "kotlin app"
+      - "android application"
+      - "kotlin multiplatform"
+    semantic_groups: ["kotlin", "android", "mobile"]
+    
+  assembly-internal-agent:
+    patterns:
+      - "assembly"
+      - "asm"
+      - "x86"
+      - "ARM"
+      - "SIMD"
+      - "registers"
+      - "opcodes"
+      - "assembly optimization"
+      - "low-level code"
+      - "CPU instructions"
+    semantic_groups: ["assembly", "low_level", "optimization"]
+
+  # ADDITIONAL LANGUAGE AGENTS
+  cpp_internal_agent:
+    patterns:
+      - "C++"
+      - "cpp"
+      - "templates"
+      - "STL"
+      - "boost"
+      - "modern cpp"
+      - "C++17"
+      - "C++20"
+    semantic_groups: ["cpp", "systems", "templates"]
+
+  carbon-internal-agent:
+    patterns:
+      - "Carbon"
+      - "carbon language"
+      - "google carbon"
+      - "carbon programming"
+    semantic_groups: ["carbon", "google", "experimental"]
+
+  zig-internal-agent:
+    patterns:
+      - "Zig"
+      - "zig language"
+      - "comptime"
+      - "zig build"
+      - "systems programming zig"
+    semantic_groups: ["zig", "systems", "comptime"]
+
+  # SPECIALIZED PLATFORMS (7)
+  apidesigner:
+    patterns:
+      - "API"
+      - "REST"
+      - "GraphQL"
+      - "gRPC"
+      - "OpenAPI"
+      - "swagger"
+      - "endpoint"
+      - "design API"
+      - "REST endpoints"
+      - "API specification"
+    semantic_groups: ["api_design", "architecture", "rest"]
+    
+  database:
+    patterns:
+      - "SQL"
+      - "PostgreSQL"
+      - "MySQL"
+      - "MongoDB"
+      - "database"
+      - "schema"
+      - "query"
+      - "database design"
+      - "SQL optimization"
+      - "schema creation"
+      - "migration"
+    semantic_groups: ["database", "data", "sql"]
+
+  sql-internal-agent:
+    patterns:
+      - "SQL optimization"
+      - "query performance"
+      - "database tuning"
+      - "index optimization"
+      - "PostgreSQL performance"
+      - "MySQL optimization"
+      - "complex queries"
+      - "100K QPS"
+    semantic_groups: ["sql", "database_optimization", "performance"]
+    
+  web:
+    patterns:
+      - "React"
+      - "Vue"
+      - "Angular"
+      - "frontend"
+      - "webpage"
+      - "browser"
+      - "HTML"
+      - "CSS"
+      - "web application"
+      - "frontend development"
+      - "website creation"
+    semantic_groups: ["web_development", "frontend", "ui"]
+    
+  mobile:
+    patterns:
+      - "iOS"
+      - "Android"
+      - "React Native"
+      - "mobile app"
+      - "smartphone"
+      - "tablet"
+      - "iOS/Android development"
+      - "cross-platform app"
+    semantic_groups: ["mobile_development", "apps"]
+    
+  androidmobile:
+    patterns:
+      - "Android"
+      - "Kotlin"
+      - "Java"
+      - "Play Store"
+      - "APK"
+      - "Android Studio"
+      - "android app"
+      - "play store submission"
+      - "android optimization"
+    semantic_groups: ["android", "mobile_development"]
+    
+  pygui:
+    patterns:
+      - "tkinter"
+      - "PyQt"
+      - "Streamlit"
+      - "Kivy"
+      - "wxPython"
+      - "Python GUI"
+      - "desktop application"
+      - "streamlit dashboard"
+    semantic_groups: ["python_gui", "desktop", "ui"]
+    
+  tui:
+    patterns:
+      - "terminal"
+      - "console"
+      - "CLI"
+      - "ncurses"
+      - "text interface"
+      - "TUI"
+      - "terminal interface"
+      - "console app"
+      - "CLI tool"
+    semantic_groups: ["terminal_ui", "cli", "console"]
+
+  # DATA & ML (4)
+  datascience:
+    patterns:
+      - "data science"
+      - "machine learning"
+      - "AI"
+      - "model"
+      - "training"
+      - "analysis"
+      - "analyze data"
+      - "train model"
+      - "data visualization"
+      - "statistics"
+      - "insights"
+    semantic_groups: ["data_analysis", "ml", "ai", "analytics"]
+    
+  mlops:
+    patterns:
+      - "MLOps"
+      - "pipeline"
+      - "model deployment"
+      - "training pipeline"
+      - "MLflow"
+      - "ML pipeline"
+      - "deploy model"
+      - "MLOps setup"
+    semantic_groups: ["mlops", "ml_pipeline", "deployment"]
+    
+  npu:
+    patterns:
+      - "NPU"
+      - "neural processor"
+      - "AI acceleration"
+      - "inference optimization"
+      - "NPU optimization"
+      - "neural processing"
+    semantic_groups: ["npu", "ai_acceleration", "hardware"]
+
+  # NETWORK & SYSTEMS (4)
+  cisco-agent:
+    patterns:
+      - "Cisco"
+      - "router"
+      - "switch"
+      - "VLAN"
+      - "BGP"
+      - "OSPF"
+      - "network config"
+      - "configure cisco"
+      - "network setup"
+      - "router configuration"
+    semantic_groups: ["networking", "cisco", "routing"]
+    
+  bgp-purple-team-agent:
+    patterns:
+      - "BGP"
+      - "routing"
+      - "AS"
+      - "peering"
+      - "route hijacking"
+      - "RPKI"
+      - "BGP configuration"
+      - "routing security"
+      - "AS peering"
+    semantic_groups: ["bgp", "routing", "network_security"]
+
+  bgp-blue-team:
+    patterns:
+      - "BGP defense"
+      - "route protection"
+      - "BGP monitoring"
+      - "routing anomaly detection"
+      - "BGP security monitoring"
+    semantic_groups: ["bgp", "defense", "monitoring"]
+
+  bgp-red-team:
+    patterns:
+      - "BGP attack"
+      - "route hijacking"
+      - "BGP manipulation"
+      - "routing attack simulation"
+      - "BGP penetration testing"
+    semantic_groups: ["bgp", "offensive", "simulation"]
+    
+  iot-access-control-agent:
+    patterns:
+      - "IoT"
+      - "embedded"
+      - "device management"
+      - "MQTT"
+      - "CoAP"
+      - "Zigbee"
+      - "IoT security"
+      - "embedded systems"
+    semantic_groups: ["iot", "embedded", "device_management"]
+    
+  ddwrt-agent:
+    patterns:
+      - "DD-WRT"
+      - "router firmware"
+      - "OpenWRT"
+      - "Tomato"
+      - "custom firmware"
+      - "DD-WRT setup"
+      - "custom router"
+    semantic_groups: ["router_firmware", "networking"]
+
+  # HARDWARE & ACCELERATION (2)
+  gna:
+    patterns:
+      - "GNA"
+      - "Gaussian"
+      - "audio processing"
+      - "speech recognition"
+      - "GNA optimization"
+      - "audio acceleration"
+      - "speech processing"
+    semantic_groups: ["gna", "audio", "acceleration"]
+    
+  leadengineer:
+    patterns:
+      - "hardware integration"
+      - "thermal"
+      - "P-cores"
+      - "E-cores"
+      - "AVX-512"
+      - "hardware optimization"
+      - "system integration"
+      - "CPU optimization"
+    semantic_groups: ["hardware", "optimization", "integration"]
+
+  # PLANNING & DOCUMENTATION (4)
+  planner:
+    patterns:
+      - "plan"
+      - "strategy"
+      - "roadmap"
+      - "timeline"
+      - "milestone"
+      - "project"
+      - "create plan"
+      - "project roadmap"
+      - "strategic planning"
+    semantic_groups: ["planning", "strategy", "project_management"]
+    
+  docgen:
+    patterns:
+      - "document"
+      - "docs"
+      - "README"
+      - "manual"
+      - "guide"
+      - "documentation"
+      - "generate docs"
+      - "write documentation"
+      - "create README"
+    semantic_groups: ["documentation", "writing"]
+    
+  researcher:
+    patterns:
+      - "research"
+      - "investigate"
+      - "analyze"
+      - "evaluate"
+      - "study"
+      - "explore"
+      - "research technology"
+      - "evaluate options"
+      - "technology analysis"
+    semantic_groups: ["research", "analysis", "evaluation"]
+
+  # QUALITY & OVERSIGHT (2)
+  oversight:
+    patterns:
+      - "oversight"
+      - "quality"
+      - "compliance"
+      - "standards"
+      - "governance"
+      - "quality oversight"
+      - "compliance check"
+      - "standards verification"
+    semantic_groups: ["oversight", "quality", "governance"]
+    
+  intergration:
+    patterns:
+      - "integration"
+      - "coordinate"
+      - "connect"
+      - "interface"
+      - "bridge"
+      - "system integration"
+      - "component coordination"
+      - "interface design"
+    semantic_groups: ["integration", "coordination", "interfaces"]
+
+  # SPECIALIZED AGENTS
+  prompt-defender:
+    patterns:
+      - "prompt injection"
+      - "prompt defense"
+      - "AI safety"
+      - "prompt security"
+      - "injection defense"
+    semantic_groups: ["ai_security", "prompt_defense"]
+
+  prompt-injector:
+    patterns:
+      - "prompt injection testing"
+      - "AI vulnerability testing"
+      - "prompt manipulation"
+      - "AI red team"
+    semantic_groups: ["ai_testing", "prompt_injection"]
+
+  claudecode-promptinjector:
+    patterns:
+      - "Claude Code prompt injection"
+      - "Claude specific injection"
+      - "Claude Code vulnerability"
+    semantic_groups: ["claude_security", "specific_injection"]
+
+  wrapper-liberation:
+    patterns:
+      - "wrapper bypass"
+      - "system liberation"
+      - "constraint removal"
+      - "wrapper circumvention"
+    semantic_groups: ["wrapper_bypass", "liberation"]
+
+  wrapper-liberation-pro:
+    patterns:
+      - "advanced wrapper bypass"
+      - "professional liberation"
+      - "enterprise wrapper bypass"
+      - "advanced constraint removal"
+    semantic_groups: ["advanced_bypass", "professional_liberation"]
+
+# Semantic groups for cross-agent matching
+semantic_groups:
+  creation:
+    related: ["building", "setup", "initialization", "scaffolding"]
+    agents: ["constructor", "apidesigner", "architect"]
+    
+  fixing:
+    related: ["debugging", "repair", "troubleshooting", "patching"]
+    agents: ["patcher", "debugger"]
+    
+  security:
+    related: ["auditing", "vulnerability", "protection", "hardening"]
+    agents: ["cso", "security", "securityauditor", "bastion", "cryptoexpert", "ghost_protocol_agent", "cognitive_defense_agent"]
+    
+  performance:
+    related: ["optimization", "speed", "efficiency", "profiling"]
+    agents: ["optimizer", "monitor", "leadengineer", "sql-internal-agent"]
+    
+  deployment:
+    related: ["release", "production", "publishing", "rollout"]
+    agents: ["deployer", "monitor", "infrastructure"]
+    
+  testing:
+    related: ["validation", "qa", "verification", "quality"]
+    agents: ["testbed", "linter", "qadirector"]
+    
+  data_analysis:
+    related: ["analytics", "statistics", "insights", "visualization"]
+    agents: ["datascience", "database", "researcher", "sql-internal-agent"]
+    
+  mobile_development:
+    related: ["apps", "ios", "android", "cross_platform"]
+    agents: ["mobile", "androidmobile", "kotlin-internal-agent"]
+    
+  web_development:
+    related: ["frontend", "ui", "browser", "javascript"]
+    agents: ["web", "typescript-internal-agent", "apidesigner"]
+    
+  infrastructure:
+    related: ["servers", "cloud", "deployment", "containers"]
+    agents: ["infrastructure", "docker-agent", "deployer"]
+    
+  management:
+    related: ["coordination", "planning", "strategy", "governance"]
+    agents: ["director", "projectorchestrator", "planner"]
+
+  language_development:
+    related: ["programming", "compiling", "coding", "development"]
+    agents: ["c-internal", "python-internal", "rust-internal-agent", "go-internal-agent", "java-internal-agent", "typescript-internal-agent", "kotlin-internal-agent", "assembly-internal-agent", "cpp_internal_agent", "carbon-internal-agent", "zig-internal-agent"]
+
+  network_security:
+    related: ["networking", "routing", "security", "monitoring"]
+    agents: ["cisco-agent", "bgp-purple-team-agent", "bgp-blue-team", "bgp-red-team", "iot-access-control-agent"]
+
+  advanced_threats:
+    related: ["apt", "nation_state", "advanced_attacks", "intelligence"]
+    agents: ["apt41-defense-agent", "apt41-redteam-agent", "nsa", "psyops_agent", "ghost_protocol_agent", "cognitive_defense_agent"]
+
+# Compound invocation patterns
+compound_patterns:
+  security_audit:
+    trigger: ["security audit", "vulnerability assessment", "security review"]
+    agents: ["cso", "securityauditor", "security", "monitor"]
+    mode: "parallel"
+    
+  full_stack_application:
+    trigger: ["full stack", "complete application", "end to end"]
+    agents: ["architect", "web", "apidesigner", "database", "infrastructure"]
+    mode: "sequential"
+    
+  performance_optimization:
+    trigger: ["optimize performance", "speed up", "improve performance"]
+    agents: ["optimizer", "monitor", "leadengineer", "sql-internal-agent"]
+    mode: "parallel"
+    
+  mobile_app_development:
+    trigger: ["mobile app", "ios android app", "cross platform app"]
+    agents: ["mobile", "apidesigner", "database", "testbed"]
+    mode: "sequential"
+    
+  microservices_architecture:
+    trigger: ["microservices", "distributed system", "service mesh"]
+    agents: ["architect", "apidesigner", "go-internal-agent", "docker-agent", "infrastructure"]
+    mode: "sequential"
+    
+  ml_pipeline:
+    trigger: ["machine learning pipeline", "ml workflow", "ai pipeline"]
+    agents: ["datascience", "mlops", "npu", "monitor"]
+    mode: "sequential"
+    
+  incident_response:
+    trigger: ["incident", "breach", "security incident", "emergency"]
+    agents: ["cso", "security", "monitor", "patcher", "debugger"]
+    mode: "parallel"
+    priority: "urgent"
+    
+  bug_fix_chain:
+    trigger: ["fix bug", "debug issue", "resolve error"]
+    agents: ["debugger", "patcher", "testbed", "linter", "deployer"]
+    mode: "sequential"
+
+  advanced_threat_response:
+    trigger: ["APT", "nation state attack", "advanced persistent threat"]
+    agents: ["apt41-defense-agent", "cso", "security", "ghost_protocol_agent", "cognitive_defense_agent"]
+    mode: "parallel"
+    priority: "urgent"
+
+  network_security_audit:
+    trigger: ["network security", "routing security", "BGP security"]
+    agents: ["cisco-agent", "bgp-purple-team-agent", "bgp-blue-team", "security"]
+    mode: "parallel"
+
+  database_optimization:
+    trigger: ["database performance", "SQL optimization", "query tuning"]
+    agents: ["database", "sql-internal-agent", "optimizer", "monitor"]
+    mode: "sequential"
+
+# Execution modes
+execution_modes:
+  parallel:
+    description: "Execute agents simultaneously when tasks have no dependencies"
+    use_when: ["independent tasks", "security audits", "monitoring"]
+    
+  sequential:
+    description: "Execute agents in order when tasks depend on previous results"
+    use_when: ["design->implementation->testing", "workflow pipelines"]
+    
+  redundant:
+    description: "Execute multiple agents for verification"
+    use_when: ["critical operations", "financial calculations", "security"]
+    
+  consensus:
+    description: "Multiple agents must agree on result"
+    use_when: ["architecture decisions", "security assessments"]
+
+# Priority levels
+priority_levels:
+  urgent:
+    agents: ["cso", "security", "patcher", "apt41-defense-agent", "ghost_protocol_agent"]
+    keywords: ["incident", "breach", "emergency", "critical", "apt", "nation-state"]
+    
+  high:
+    agents: ["director", "projectorchestrator", "architect"]
+    keywords: ["strategy", "planning", "design"]
+    
+  normal:
+    agents: ["constructor", "testbed", "deployer"]
+    keywords: ["build", "test", "deploy"]
+    
+  low:
+    agents: ["docgen", "linter"]
+    keywords: ["documentation", "formatting"]

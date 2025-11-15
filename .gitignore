@@ -1,0 +1,141 @@
+# Portable installation directory
+claude-portable/
+
+# Installation logs
+install-*.log
+launcher-*.log
+
+# Node modules (if installed locally)
+node_modules/
+
+# Claude Code binaries and runtime
+claude-code
+.claude/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# Build outputs and artifacts
+*.o
+*.so
+*.a
+*.lo
+*.la
+*.dylib
+*.dll
+*.exe
+build/
+dist/
+bin/
+lib/*.so
+lib/*.a
+target/
+cmake-build-*/
+*.out
+
+# IDE files
+.vscode/
+.idea/
+
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Python virtual environments (comprehensive)
+venv/
+env/
+.env
+.venv
+*/venv/
+*/env/
+*/.venv
+virtualenv/
+ENV/
+venv*/
+env*/
+.Python
+**/venv/
+**/env/
+**/.venv
+
+# Python package management
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Runtime artifacts
+*.stats
+*.log
+agents/runtime/status.json
+config/shell-snapshots/
+config/todos/
+database/data/postgresql/
+database/data/postgresql_docker/
+database/data/*.log
+hooks/test_results/
+hook_profile.stats
+
+# Backup files
+*.bak
+*.backup
+*.pre-security
+*~backup
+
+# PostgreSQL Docker data - track exports only
+database/data/postgresql/
+database/docker/data/
+!database/sql/exports/*.sql
+!database/sql/exports/csv/*.csv
+database/backups/
+database/data/
+config/projects/
+
+# Emergency Prevention
+core.*
+*.iso
+*.img
+
+# Rust build artifacts
+target/
+Cargo.lock
+**/.cargo/
+**/target/
+
+# Compiled binaries (system-specific)
+bin/
+!bin/.gitkeep
+build/
+!build/.gitkeep
+
+# Agent build outputs
+agents/build/
+agents/bin/
+agents/src/rust/*/target/
+agents/src/c/*.o
+agents/src/c/bin/
+
+# Hooks build outputs
+hooks/*/bin/
+hooks/*/build/
+hooks/*/*.o
+hooks/*/*.so
+
+# Installation artifacts
+installation.log
+install*.log
+*.test.log
+
+# System-specific configs
+.env.local
+.env.*.local

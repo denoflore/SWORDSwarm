@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.7.0-pg16
+    container_name: claude-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: claude_agents_auth
+      POSTGRES_USER: claude_agent
+      POSTGRES_PASSWORD: claude_secure_2024
+      POSTGRES_INITDB_ARGS: "--auth-host=scram-sha-256"
+    ports:
+      - "5433:5432"
+    volumes:
+      - claude_postgres_data:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U claude_agent -d claude_agents_auth"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  claude_postgres_data:
+    driver: local

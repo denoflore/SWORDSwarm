@@ -1,0 +1,228 @@
+CLAUDE CODE AGENT FRAMEWORK MANIFEST
+=====================================
+
+Package: claude-code-agent-framework
+Version: 7.0.0
+Date: 2025-08-20
+Status: PRODUCTION
+Claude Code: v1.0.77 (@anthropic-ai/claude-code)
+Repository: https://github.com/SWORDIntel/claude-backups
+Size: ~50MB (repository), ~300MB (portable), ~60MB (system install)
+Agents: 47 production agents (full ecosystem)
+
+CONTENTS:
+---------
+
+## Root Files
+/CLAUDE.md                              # Project context (45KB)
+/README.md                              # Quick start guide  
+/VERSION                                # Version: 7.0.0
+/MANIFEST.txt                           # This file
+/DIRECTORY_STRUCTURE.md                 # Navigation guide
+/CLAUDE_UNIFIED_SETUP.md                # Unified wrapper docs
+/INSTALLER_COMPARISON.md                # Installer comparison
+/AGENT_VISIBILITY_FIX.md                # Agent visibility fix
+/TANDEM_ORCHESTRATION_SETUP.md          # Tandem setup guide
+
+## Installers Directory (/installers/)
+/installers/claude-installer.sh         # Full Installer v5.4 (43KB)
+/installers/claude-livecd-unified-with-agents.sh  # LiveCD installer (36KB)
+/installers/claude-portable-launch.sh   # Portable installer
+/installers/claude-quick-launch-agents.sh  # Quick installer
+
+## Orchestration Directory (/orchestration/)
+/orchestration/claude-unified           # Main unified wrapper (426 lines)
+/orchestration/claude-enhanced          # Enhanced wrapper
+/orchestration/claude-orchestrate       # Direct orchestration
+/orchestration/claude-orchestration-bridge.py  # Python bridge
+/orchestration/python-orchestrator-launcher.sh # Standalone launcher
+
+## Scripts Directory (/scripts/)
+/scripts/sync-agents-to-claude.sh       # Agent sync to ~/.claude/
+/scripts/setup-tandem-for-claude.sh     # Tandem setup script
+/scripts/test-agent-visibility.sh       # Agent visibility test
+
+## Tools Directory (/tools/)
+/tools/register-custom-agents.py        # Agent registration
+/tools/standardize-all-agents.py        # Agent standardization
+/tools/claude-global-agents-bridge.py   # Global agent bridge
+
+## Config Directory (/config/)
+/config/claude-agent-monitor.service    # NEW: Systemd service for agent monitoring
+/config/agent-monitor.cron              # NEW: Cron fallback for monitoring
+
+## Scripts Directory
+/scripts/
+  ├── statusline.lua                    # God-tier statusline for Neovim
+  ├── statusline.md                     # Statusline documentation
+  ├── fix-repos.sh                      # Repository fix script
+  ├── install.sh                        # Installation helper
+  └── repos.sh                          # Repository management
+
+## Agents Directory (47 production agents)
+/agents/
+  ├── Agent Files (47 total):
+  │   ├── DIRECTOR.md                   # Strategic command and control
+  │   ├── PROJECTORCHESTRATOR.md        # Tactical coordination nexus
+  │   ├── ARCHITECT.md                  # System design specialist
+  │   ├── SECURITY.md                   # Comprehensive security analysis
+  │   ├── [43 more agents...]           # Complete ecosystem
+  │   └── Template.md                   # v7.0 agent template
+  │
+  ├── Source Code (/agents/src/):
+  │   ├── c/                            # C implementations (84 files)
+  │   ├── python/                       # Python implementations (24 files)
+  │   │   ├── production_orchestrator.py
+  │   │   ├── tandem_orchestrator.py
+  │   │   └── agent_registry.py
+  │   └── rust/                         # Rust components
+  │
+  ├── Binary Communications System:
+  │   └── 4.2M msg/sec protocol         # Ultra-fast messaging
+  │
+  └── Supporting Directories:
+      ├── docs/                          # Agent documentation
+      ├── admin/                         # Administrative tools
+      ├── monitoring/                    # System monitoring
+      └── .backups/                      # Historical backups
+  │   ├── Web.md                        # Modern web frameworks
+  │   ├── Mobile.md                     # iOS/Android development
+  │   ├── PyGUI.md                      # Python GUI development
+  │   ├── TUI.md                        # Terminal UI specialist
+  │   └── python-internal.md            # Python execution environment
+  │
+  ├── Data & ML:
+  │   ├── DataScience.md                # Data analysis and ML
+  │   └── MLOps.md                      # ML pipeline and deployment
+  │
+  ├── Support:
+  │   ├── Docgen.md                     # Documentation engineering
+  │   └── RESEARCHER.md                 # Technology evaluation
+  │
+  ├── Template.md                       # Agent template v7.0
+  ├── STATUSLINE_INTEGRATION.md         # Statusline documentation
+  ├── admin/                            # Admin tools and TUI
+  ├── binary-communications-system/     # High-performance IPC
+  ├── src/                              # Source code:
+  │   ├── c/                            # C implementations (84 files)
+  │   ├── python/                       # Tandem Orchestration System
+  │   │   ├── production_orchestrator.py  # Main orchestration (608 lines)
+  │   │   ├── agent_registry.py        # Agent discovery (461 lines)
+  │   │   └── test_tandem_system.py    # Test suite (331 lines)
+  │   └── rust/                         # Rust components
+  ├── docs/                             # Agent documentation
+  ├── monitoring/                       # Monitoring and metrics
+  └── oldagents/                        # Legacy agent backups
+
+## Documentation Directory
+/docs/
+  ├── AGENT_FRAMEWORK_V7.md            # Agent framework documentation
+  ├── AGENT_QUICK_REFERENCE_V7.md      # Quick reference guide
+  ├── COMPLETE_SETUP_DOCUMENTATION.md  # Comprehensive documentation
+  ├── TANDEM_ORCHESTRATION_SYSTEM.md   # NEW: Orchestration technical docs
+  └── TANDEM_QUICK_START.md            # NEW: Orchestration quick reference
+
+/deprecated/                            # Old scripts (reference only)
+  ├── claude-agents-installer.sh
+  ├── claude-agents-installer-noroot.sh
+  ├── claude-agents-livecd.sh
+  ├── claude-agents-tpm.sh
+  ├── claude-deployment-tui.sh
+  ├── claude-installer.sh
+  ├── claude-livecd-unified.sh
+  ├── claude-quick-launch.sh
+  ├── docker-installer.sh
+  ├── setup-agents.sh
+  └── (documentation files)
+
+SYSTEM REQUIREMENTS:
+--------------------
+- OS: Ubuntu 24.04+ LiveCD
+- CPU: x86_64 (optimized for Intel Core Ultra)
+- RAM: 2GB minimum
+- Network: Internet connection required
+- Disk: 100MB free space
+
+FEATURES:
+---------
+✓ Claude Code (not CLI) installation v1.0.77
+✓ Zero external dependencies - auto-installs npm/node
+✓ LiveCD optimized (non-persistent)
+✓ Auto permission bypass for Claude Code
+✓ 37 production agents (5 expert + 32 specialized)
+✓ NEW: Agent auto-discovery with monitoring
+✓ NEW: ML-style fuzzy matching for invocation
+✓ NEW: Tandem Orchestration System (Python-first)
+✓ NEW: Unified orchestration + permission bypass
+✓ NEW: 5 execution modes for different requirements
+✓ God-tier statusline (Neovim/Vim/Nano/Shell)
+✓ Nano as default editor with syntax highlighting
+✓ AVX512/AVX2 SIMD acceleration
+✓ P-core/E-core aware for Intel hybrid CPUs
+✓ First-launch helper with /config and /terminal-setup
+✓ Local agents folder detection (same directory)
+✓ 75+ installation retry attempts before fallback
+✓ Organized directory structure with symlinks
+
+INSTALLATION:
+-------------
+1. Unified Installer v4.0 (RECOMMENDED):
+   chmod +x installers/claude-installer.sh
+   ./installers/claude-installer.sh --full
+   
+   Options:
+   --quick    # Minimal components
+   --full     # All features (agents, orchestration, statusline)
+   --portable # Self-contained installation
+   --custom   # Choose components
+   --auto     # No prompts
+   --dry-run  # Test installation
+
+2. Quick install (legacy):
+   ./installers/claude-quick-launch-agents.sh
+
+3. Portable install (self-contained):
+   ./installers/claude-portable-launch.sh
+
+4. Manual install with options:
+   ./installers/claude-livecd-unified-with-agents.sh
+
+WHAT GETS INSTALLED:
+--------------------
+- Claude Code → ~/.local/bin/claude
+- Claude Agents → ~/.local/share/claude/agents/
+- GitHub CLI → ~/.local/bin/gh
+- Nano editor with enhanced config
+- Statusline for Neovim/Vim/Nano/Shell
+- Agent Registration → ~/.local/bin/register-custom-agents
+- Orchestration Commands:
+  * claude-unified (permission bypass + orchestration)
+  * claude-enhanced (seamless integration)
+  * claude-orchestrate (direct orchestration)
+- Standard Commands:
+  * claude (with auto permission bypass)
+  * claude-normal (standard mode)
+  * claude-first-launch (guided setup)
+- Monitoring Services:
+  * claude-agent-monitor.service (systemd)
+  * Agent auto-discovery cron job
+
+KNOWN ISSUES:
+-------------
+- AVX-512 disabled by microcode 0x20 (Intel ME restriction)
+- Binary communication system fails due to microcode restrictions
+- /tmp has noexec on LiveCD
+- Repository key warnings (can ignore)
+- Python-first mode active until hardware restrictions resolved
+
+SUPPORT:
+--------
+GitHub: SWORDIntel/claude-backups
+Token: Embedded for LiveCD convenience
+
+SECURITY NOTE:
+--------------
+This package includes hardcoded credentials for LiveCD convenience.
+For production use, replace with your own tokens.
+
+END OF MANIFEST

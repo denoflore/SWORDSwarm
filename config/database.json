@@ -1,0 +1,7 @@
+{
+  "host": "localhost",
+  "port": 5433,
+  "database": "claude_agents_auth",
+  "user": "claude_agent",
+  "password": "claude_secure_2024"
+}

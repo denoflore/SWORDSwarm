@@ -1,0 +1,17 @@
+{
+  "project_root": "/home/ubuntu/claude-backups",
+  "agents_dir": "/home/ubuntu/claude-backups/agents",
+  "python_path": "/home/ubuntu/claude-backups/agents/src/python",
+  "venv_dir": "/home/ubuntu/.local/share/claude/venv",
+  "orchestrators": {
+    "production": "/home/ubuntu/claude-backups/agents/src/python/production_orchestrator.py",
+    "tandem": "/home/ubuntu/claude-backups/agents/src/python/tandem_orchestrator.py"
+  },
+  "execution_modes": [
+    "INTELLIGENT",
+    "REDUNDANT",
+    "CONSENSUS",
+    "SPEED_CRITICAL",
+    "PYTHON_ONLY"
+  ]
+}

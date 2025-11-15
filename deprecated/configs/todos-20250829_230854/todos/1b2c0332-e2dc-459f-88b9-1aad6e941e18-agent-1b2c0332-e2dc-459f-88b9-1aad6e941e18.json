@@ -1,0 +1,37 @@
+[
+  {
+    "content": "Fix repository configuration in chroot environment",
+    "status": "completed",
+    "activeForm": "Fixed repository configuration in chroot environment"
+  },
+  {
+    "content": "Test improved build with DNS and locale fixes",
+    "status": "completed",
+    "activeForm": "Successfully tested improved build with DNS and locale fixes"
+  },
+  {
+    "content": "Fix Python module import errors",
+    "status": "completed",
+    "activeForm": "Fixed Python module import errors"
+  },
+  {
+    "content": "Run complete LiveCD build successfully",
+    "status": "completed",
+    "activeForm": "Successfully running complete LiveCD build"
+  },
+  {
+    "content": "Create squashfs filesystem from build",
+    "status": "in_progress",
+    "activeForm": "Creating squashfs filesystem (90% complete)"
+  },
+  {
+    "content": "Create bootable ISO image",
+    "status": "pending",
+    "activeForm": "Ready to create bootable ISO image"
+  },
+  {
+    "content": "Test final ISO image",
+    "status": "pending",
+    "activeForm": "Ready to test final ISO image"
+  }
+]

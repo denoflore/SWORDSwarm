@@ -1,0 +1,59 @@
+7.1.0
+Release Date: 2025-09-15
+Platform: Intel Core Ultra 7 155H (Meteor Lake)
+Status: PRODUCTION
+Claude Code: v1.0.113 (@anthropic-ai/claude-code)
+Repository: https://github.com/SWORDIntel/claude-backups
+
+Current State (2025-09-15):
+- AGENTS: 91 production agents with global access
+- ORCHESTRATION: Tandem system with 85.7% success rate
+- DATABASE: PostgreSQL 17 with >2000 auth/sec
+- PROTOCOL: 4.2M msg/sec binary communications
+- INSTALLATION: Multiple methods (full, LiveCD, portable)
+- UPGRADE: Comprehensive upgrade system for all modules
+- ACCESS: Global claude command from any directory
+
+Key Features:
+- claude-unified wrapper with permission bypass
+- ~/.claude/agents/ symlink for Task tool discovery
+- ~/.claude/orchestration/ for Tandem system
+- Python venv support at ~/.local/share/claude/venv/
+- Enhanced installers with dynamic path detection
+- Comprehensive documentation and setup guides
+
+Changes in 7.1.0:
+- NEW: Comprehensive Upgrade System v1.0 for all Claude modules
+- NEW: Module-specific upgrade capabilities (Claude Code, Python installer, wrappers, agents, learning system, OpenVINO, database)
+- NEW: Backup and rollback capabilities with detailed logging
+- NEW: Dry-run mode for safe upgrade testing
+- NEW: Version detection and upgrade necessity analysis
+- NEW: Shell wrapper integration for --upgrade and --upgrade-module options
+- IMPROVED: Agent count increased to 91 specialized agents
+- IMPROVED: Claude Code updated to v1.0.113
+- ADDED: Cross-component compatibility checking
+- ADDED: Comprehensive upgrade documentation and examples
+
+Changes in 7.0.0:
+- NEW: Unified Installer v4.0 - The One True Installer
+- NEW: Tandem Orchestration System (Python-first with C integration)
+- NEW: Complete agent framework with 37 specialized agents
+- NEW: Unified orchestration (permission bypass + orchestration)
+- NEW: Global agent discovery and registration
+- NEW: ML-style fuzzy matching for agent invocation
+- IMPROVED: 75+ installation retry attempts
+- IMPROVED: Zero learning curve design
+- ADDED: Agent auto-invocation patterns
+- ADDED: Production-ready monitoring and metrics
+
+Changes in 6.0.0-portable:
+- NEW: Portable installer (claude-portable-launch.sh)
+- Everything in one directory (~300MB)
+- Fixed AVX-512 cloaking detection
+- Runtime AVX-512 test, not just cpuinfo
+- Fixed npm package: @anthropic-ai/claude-code
+- Added _GNU_SOURCE for CPU affinity
+- Three installation methods
+- Local Node.js option (no sudo needed)
+
+Previous versions: See git history

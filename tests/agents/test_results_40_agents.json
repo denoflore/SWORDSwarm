@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-24T00:18:36.988320",
+  "tests_passed": 8,
+  "tests_failed": 0,
+  "agents_found": 55,
+  "agents_missing": [
+    "jsinternal",
+    "mobile",
+    "gnu",
+    "pythoninternal",
+    "javainternal",
+    "swiftinternal",
+    "npu",
+    "gointernal",
+    "kotlininternal",
+    "debugger",
+    "scalainternal",
+    "rubyinternal",
+    "rustinternal"
+  ],
+  "python_fallback_active": true,
+  "binary_protocol_active": false,
+  "detailed_results": {}
+}

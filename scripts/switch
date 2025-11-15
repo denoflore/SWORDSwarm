@@ -1,0 +1,3 @@
+#!/bin/bash
+# Convenience shortcut for switch.sh
+exec ./agents/system/switch.sh "$@"

@@ -1,0 +1,35 @@
+{
+  "total_time": 6.747245788574219e-05,
+  "tasks_submitted": 0,
+  "final_metrics": {
+    "shadowgit_summary": {
+      "total_tasks": 0,
+      "completed_tasks": 0,
+      "runtime_seconds": 0.03747367858886719,
+      "tasks_per_second": 0.0
+    },
+    "performance_metrics": {
+      "baseline_lines_per_sec": 930000000.0,
+      "current_lines_per_sec": 0.0,
+      "peak_lines_per_sec": 0.0,
+      "target_lines_per_sec": 3500000000.0,
+      "speedup_achieved": 0.0,
+      "target_achievement_percent": 0
+    },
+    "hardware_utilization": {
+      "avx512_tasks": 0,
+      "npu_tasks": 0,
+      "io_uring_operations": 0,
+      "c_library_available": false,
+      "phase3_components_available": true,
+      "integration_available": false
+    },
+    "system_status": {
+      "shadowgit_c_active": false,
+      "phase3_pipeline_active": false,
+      "monitoring_active": true,
+      "target_met": false
+    }
+  },
+  "success": false
+}
