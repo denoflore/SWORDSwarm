@@ -12,7 +12,7 @@ Claude Agent Framework is an enterprise-grade platform for building intelligent,
 
 ## 🎯 Key Features
 
-- **🤖 98 Specialized Agents** - Pre-built agents for development, security, infrastructure, and operations
+- **🤖 88 Specialized Agents** - Pre-built agents for development, security, infrastructure, and operations
 - **⚡ Hardware Accelerated** - 7-10x speedup with Intel NPU (11-26 TOPS) and AVX2/AVX-512 SIMD
 - **🧠 AI-Powered Development** - Integrated OpenAI Codex for code generation, review, and refactoring
 - **🏗️ Three-Tier Architecture** - Clean separation: Binary Layer (C/Rust) → Hook Layer (Python) → Agent Layer
