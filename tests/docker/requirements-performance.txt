@@ -15,8 +15,8 @@ objgraph==3.6.1
 
 # Load testing
 locust==2.31.8
-aiohttp==3.10.10
-requests==2.32.3
+aiohttp==3.12.14
+requests==2.32.4
 httpx==0.27.2
 
 # Async performance utilities
@@ -58,7 +58,7 @@ sqlite3==1.0.0
 sqlalchemy==2.0.36
 
 # JSON performance
-orjson==3.10.7
+orjson==3.11.4
 ujson==5.10.0
 
 # Logging performance
