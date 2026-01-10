@@ -20,8 +20,8 @@ semgrep==1.89.0
 
 # Load testing and stress testing  
 locust==2.31.8
-aiohttp==3.10.10
-requests==2.32.3
+aiohttp==3.12.14
+requests==2.32.4
 
 # Async testing utilities
 asynctest==0.13.0
